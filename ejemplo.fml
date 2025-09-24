@@ -1,0 +1,14 @@
+#nombre_de_empresa @texto
+  >> ¿Cómo se llama la empresa?
+  
+#existe_la_empresa @booleano
+  >> ¿Existe la empresa?
+  
+#presupuesto_anual_medio @numero
+  ¿formulario.existe_la_empresa?
+  >> ¿Cuál es el presupuesto anual medio?
+
+#tamanio_de_empresa @opcion
+  ¿formulario.existe_la_empresa?
+  >> ¿Qué tamaño tiene la empresa?
+  [ Pequeña empresa | Mediana empresa | Gran empresa ]
